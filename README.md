@@ -2,6 +2,10 @@
 
 # Laravel Rust Topic Normalizer
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-topic-normalizer?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-topic-normalizer/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-topic-normalizer?style=flat-square)](LICENSE.md)
+
 Normalize free-form tags into unique, GitHub-style topic slugs in [Laravel for Rust](https://laravel.com/rust). Each tag is transliterated, lowercased and hyphenated, then the list is filtered by length, de-duplicated and capped.
 
 Rust port of [jeffersongoncalves/laravel-topic-normalizer](https://github.com/jeffersongoncalves/laravel-topic-normalizer).
