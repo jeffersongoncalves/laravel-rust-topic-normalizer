@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-topic-normalizer](https://github.com/je
 
 ```toml
 [dependencies]
-laravel-rust-topic-normalizer = { git = "https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer" }
+laravel-rust-topic-normalizer = "0.2"
 ```
 
 ```rust
