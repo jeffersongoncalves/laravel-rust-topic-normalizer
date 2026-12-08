@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-topic-normalizer"
+name = "jeffersongoncalves-laravel-rust-topic-normalizer"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Normalize free-form tags into unique GitHub-style topic slugs in 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer"
 keywords = ["laravel", "topics", "slug", "tags"]
+
+[lib]
+name = "laravel_rust_topic_normalizer"
 
 [dependencies]
 deunicode = "1.6.2"
